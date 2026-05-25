@@ -1,0 +1,48 @@
+<div class="login-container">
+  <div class="login-form-wrapper">
+    <h2 class="title">Connexion</h2>
+    <form (ngSubmit)="onSubmit()" class="login-form">
+      <div class="form-group">
+        <label for="username">Identifiant ou email</label>
+        <input
+          type="text"
+          id="username"
+          [(ngModel)]="username"
+          name="username"
+          required
+          placeholder="ex: recruteur ou recruteur@recrutement.com"
+          [disabled]="loading"
+        />
+      </div>
+      <div class="form-group">
+        <label for="password">Mot de passe</label>
+        <input
+          type="password"
+          id="password"
+          [(ngModel)]="password"
+          name="password"
+          required
+          placeholder="Votre mot de passe"
+          [disabled]="loading"
+        />
+      </div>
+      <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
+      <button type="submit" class="btn-submit" [disabled]="loading">
+        {{ loading ? 'Connexion...' : 'Se connecter' }}
+      </button>
+    </form>
+
+    <div class="demo-accounts">
+      <p class="demo-title">Comptes de démonstration :</p>
+      <button
+        type="button"
+        class="demo-btn"
+        *ngFor="let account of demoAccounts"
+        (click)="fillDemo(account)"
+        [disabled]="loading"
+      >
+        {{ account.label }}
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/api-gateway/api-gateway.iml" filepath="$PROJECT_DIR$/api-gateway/api-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/auth-service/auth-service.iml" filepath="$PROJECT_DIR$/auth-service/auth-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/candidate-service/candidate-service.iml" filepath="$PROJECT_DIR$/candidate-service/candidate-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/chatbot-service/chatbot-service.iml" filepath="$PROJECT_DIR$/chatbot-service/chatbot-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/eureka-server/eureka-server.iml" filepath="$PROJECT_DIR$/eureka-server/eureka-server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/interview-service/interview-service.iml" filepath="$PROJECT_DIR$/interview-service/interview-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/notification-service/notification-service.iml" filepath="$PROJECT_DIR$/notification-service/notification-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/offer-service/offer-service.iml" filepath="$PROJECT_DIR$/offer-service/offer-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/recruitment-service/recruitment-service.iml" filepath="$PROJECT_DIR$/recruitment-service/recruitment-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/report-service/report-service.iml" filepath="$PROJECT_DIR$/report-service/report-service.iml" />
+    </modules>
+  </component>
+</project>

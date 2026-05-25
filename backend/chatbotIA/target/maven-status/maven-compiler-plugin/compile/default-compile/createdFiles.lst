@@ -1,0 +1,12 @@
+com\recrutement\chatbot\config\CorsConfig$1.class
+com\recrutement\chatbot\client\LogiqueMetierClient$2.class
+com\recrutement\chatbot\dto\ChatbotResponseDto.class
+com\recrutement\chatbot\service\ChatbotService.class
+com\recrutement\chatbot\controller\ChatbotController.class
+com\recrutement\chatbot\client\LogiqueMetierClient.class
+com\recrutement\chatbot\ChatbotServiceApplication.class
+com\recrutement\chatbot\client\LogiqueMetierClient$1.class
+com\recrutement\chatbot\config\CorsConfig.class
+com\recrutement\chatbot\client\LogiqueMetierClient$3.class
+com\recrutement\chatbot\dto\ChatMessageRequestDto.class
+com\recrutement\chatbot\dto\ChatMessageResponseDto.class
